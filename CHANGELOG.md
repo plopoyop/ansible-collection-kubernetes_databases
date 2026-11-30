@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.10.1](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.10.1) (2026-11-30)
+
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_databases/compare/4.10.0...4.10.1)
+
+**Merged pull requests:**
+
+- fix\(deps\): update git \(2.56.0 → 2.56.1\) [\#179](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/179) ([plopoyop](https://github.com/plopoyop))
+
 ## [4.10.0](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.10.0) (2026-11-28)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_databases/compare/4.9.0...4.10.0)
