@@ -1,8 +1,12 @@
 # Changelog
 
-## [4.10.1](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.10.1) (2026-12-03)
+## [4.11.0](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.11.0) (2026-12-06)
 
-[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_databases/compare/4.10.0...4.10.1)
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_databases/compare/4.10.0...4.11.0)
+
+## ⛵ Helm Charts
+
+- feat\(helm\): update chart mongodb-kubernetes \(1.16.0 → 1.17.0\) [\#181](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/181) ([plopoyop](https://github.com/plopoyop))
 
 ## ⚙️ Dependencies
 
