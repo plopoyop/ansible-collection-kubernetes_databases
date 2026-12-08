@@ -45,7 +45,7 @@ ansible-galaxy collection install plopoyop.kubernetes_databases
 | Redis Replication | v0.17.1            | `redis_instance`      | [View README](roles/redis_instance/README.md)    |
 | Redis Cluster     | v0.17.10            | `redis_instance`      | [View README](roles/redis_instance/README.md)    |
 | Redis Sentinel    | v0.16.14           | `redis_instance`      | [View README](roles/redis_instance/README.md)    |
-| Redis Operator    | v0.27.0            | `redis_operator`      | [View README](roles/redis_operator/README.md)    |
+| Redis Operator    | v0.28.0            | `redis_operator`      | [View README](roles/redis_operator/README.md)    |
 
 ### Tags
 
