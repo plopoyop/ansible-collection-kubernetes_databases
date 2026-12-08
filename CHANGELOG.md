@@ -7,6 +7,7 @@
 ## ⛵ Helm Charts
 
 - feat\(helm\): update chart redis-operator \(0.27.0 → 0.28.0\) [\#185](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/185) ([plopoyop](https://github.com/plopoyop))
+- fix\(helm\): update chart redis-sentinel \(0.16.14 → 0.16.16\) [\#184](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/184) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart redis-cluster \(0.17.8 → 0.17.10\) [\#182](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/182) ([plopoyop](https://github.com/plopoyop))
 
 ## [4.11.0](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.11.0) (2026-12-06)
