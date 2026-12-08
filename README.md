@@ -42,7 +42,7 @@ ansible-galaxy collection install plopoyop.kubernetes_databases
 | Postgres Operator | v2.0.3            | `postgres_operator`   | [View README](roles/postgres_operator/README.md) |
 | Postgres Instance | v0.2.0             | `postgres_instance`   | [View README](roles/postgres_instance/README.md) |
 | Redis Standalone  | v0.16.10            | `redis_instance`      | [View README](roles/redis_instance/README.md)    |
-| Redis Replication | v0.17.1            | `redis_instance`      | [View README](roles/redis_instance/README.md)    |
+| Redis Replication | v0.17.3            | `redis_instance`      | [View README](roles/redis_instance/README.md)    |
 | Redis Cluster     | v0.17.10            | `redis_instance`      | [View README](roles/redis_instance/README.md)    |
 | Redis Sentinel    | v0.16.16           | `redis_instance`      | [View README](roles/redis_instance/README.md)    |
 | Redis Operator    | v0.28.0            | `redis_operator`      | [View README](roles/redis_operator/README.md)    |
