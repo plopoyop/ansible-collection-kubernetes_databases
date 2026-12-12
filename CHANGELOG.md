@@ -6,6 +6,7 @@
 
 ## ⚙️ Dependencies
 
+- feat\(ansible\)!: Update kubernetes.core \(6.6.0 → 7.0.0\) [\#188](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/188) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v48.0.1 → v48.0.2\) [\#187](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/187) ([plopoyop](https://github.com/plopoyop))
 
 **Merged pull requests:**
