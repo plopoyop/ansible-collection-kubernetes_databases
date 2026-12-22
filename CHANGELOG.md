@@ -1,8 +1,12 @@
 # Changelog
 
-## [4.12.1](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.12.1) (2026-12-17)
+## [4.12.1](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.12.1) (2026-12-22)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_databases/compare/4.12.0...4.12.1)
+
+## ⛵ Helm Charts
+
+- fix\(helm\): update chart redis-operator \(0.28.0 → 0.28.1\) [\#194](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/194) ([plopoyop](https://github.com/plopoyop))
 
 ## ⚙️ Dependencies
 
