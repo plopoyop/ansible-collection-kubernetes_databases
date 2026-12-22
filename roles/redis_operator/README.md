@@ -177,7 +177,7 @@ Helm chart version to install
 #### Default value
 
 ```YAML
-redis_operator_helm_version: 0.28.0
+redis_operator_helm_version: 0.28.1
 ```
 
 ### redis_operator_image_name
