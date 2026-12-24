@@ -1,6 +1,6 @@
 # Changelog
 
-## [4.12.1](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.12.1) (2026-12-22)
+## [4.12.1](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.12.1) (2026-12-24)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_databases/compare/4.12.0...4.12.1)
 
@@ -11,6 +11,7 @@
 
 ## ⚙️ Dependencies
 
+- fix\(ci\): update renovatebot/github-action action \(v48.0.3 → v48.0.4\) [\#195](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/195) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v48.0.2 → v48.0.3\) [\#192](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/192) ([plopoyop](https://github.com/plopoyop))
 - feat\(ansible\)!: Update kubernetes.core \(6.6.0 → 7.0.0\) [\#188](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/188) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v48.0.1 → v48.0.2\) [\#187](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/187) ([plopoyop](https://github.com/plopoyop))
