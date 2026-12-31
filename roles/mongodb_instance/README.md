@@ -31,7 +31,10 @@ It install community operator via its helm chart and deploy mongodb replicatset.
 
 ### mongodb_default_instance
 
-default values for helm chart deployement
+default values for helm chart deployement.
+`fullname_override` sets the chart `fullnameOverride`, which names the MongoDBCommunity resource and its
+dependent resources (empty: `<release>-mongodb-instance` unless the release name contains the chart name).
+Set it to keep existing resource names when moving a release from another chart.
 
 **_Type:_** dict<br />
 
@@ -40,6 +43,7 @@ default values for helm chart deployement
 ```YAML
 mongodb_default_instance:
   name: '{{ mongodb_instance_name }}'
+  fullname_override: ''
   namespace: '{{ mongodb_instance_namespace }}'
   version: '{{ mongodb_instance_version }}'
   feature_compatibility_version: "{{ (mongodb_instance_version | ansible.builtin.split('.'))[0] }}.{{ (mongodb_instance_version | ansible.builtin.split('.'))[1] }}"

@@ -1,6 +1,10 @@
 ---
 name: "{{ mongodb_instance.name }}"
 
+{% if mongodb_instance.fullname_override | default('') | length > 0 %}
+fullnameOverride: "{{ mongodb_instance.fullname_override }}"
+{% endif %}
+
 type: ReplicaSet
 
 version: "{{ mongodb_instance.version }}"

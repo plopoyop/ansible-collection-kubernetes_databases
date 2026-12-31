@@ -33,6 +33,14 @@ mongodb_operator_crds_upgrade_enabled: true
 # Deployment name for mongodb community operator chart
 mongodb_operator_deployment_name: "mongodb-operator"
 
+# @var mongodb_operator_name
+# @var mongodb_operator_name:type: string
+# @var mongodb_operator_name:description: >
+# Name of the operator Deployment, ServiceAccount and RBAC resources (chart `operator.name`).
+# The default equals the MongoDB Community Operator default name: override it when migrating from that operator.
+# The Deployment selector derives from it, so changing it on an existing release makes the helm upgrade fail.
+mongodb_operator_name: "mongodb-kubernetes-operator"
+
 # @var mongodb_operator_replicas
 # @var mongodb_operator_replicas:type: int
 # @var mongodb_operator_replicas:description: >

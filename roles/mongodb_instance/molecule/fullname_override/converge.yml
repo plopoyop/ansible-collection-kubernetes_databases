@@ -1,0 +1,17 @@
+---
+- name: "Converge"
+  hosts: "localhost"
+  connection: "local"
+  gather_facts: false
+  tasks:
+    - name: "Install mongodb with a fixed resource name"
+      ansible.builtin.import_role:
+        name: "mongodb_instance"
+      vars:
+        mongodb_instance_name: "legacy-mongodb"
+        mongodb_instance_namespace: "mongodb-legacy"
+        mongodb_instance_admin_password: "password"
+        mongodb_instance_members: 1
+        mongodb_instance_values_override:
+          fullname_override: "legacy-mongodb"
+          create_service_account: true
