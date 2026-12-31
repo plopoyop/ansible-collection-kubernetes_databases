@@ -1,8 +1,12 @@
 # Changelog
 
-## [4.12.1](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.12.1) (2026-12-24)
+## [4.13.0](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.13.0) (2026-12-31)
 
-[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_databases/compare/4.12.0...4.12.1)
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_databases/compare/4.12.0...4.13.0)
+
+## 🚀 New Features
+
+- feat\(mongodb\): add options to migrate from the Community Operator [\#196](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/196) ([plopoyop](https://github.com/plopoyop))
 
 ## ⛵ Helm Charts
 
