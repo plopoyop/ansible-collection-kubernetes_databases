@@ -1,0 +1,55 @@
+---
+- name: "Verify"
+  hosts: "localhost"
+  connection: "local"
+  gather_facts: false
+
+  tasks:
+    - name: "Wait for the 'legacy-mongodb' MongoDBCommunity resource to be running."
+      kubernetes.core.k8s_info:
+        api_version: "mongodbcommunity.mongodb.com/v1"
+        kind: "MongoDBCommunity"
+        name: "legacy-mongodb"
+        namespace: "mongodb-legacy"
+      register: "mongodb_resource"
+      until:
+        - mongodb_resource.resources | length > 0
+        - mongodb_resource.resources[0].status.phase | default('') == "Running"
+      retries: 60
+      delay: 10
+
+    - name: "Wait for the 'legacy-mongodb' StatefulSet to be available."
+      kubernetes.core.k8s_info:
+        kind: "StatefulSet"
+        name: "legacy-mongodb"
+        namespace: "mongodb-legacy"
+      register: "stateful_set"
+      until:
+        - stateful_set.resources | length > 0
+        - stateful_set.resources[0].status.availableReplicas | default(0) == 1
+      retries: 30
+      delay: 5
+
+    - name: "Get the admin password secret."
+      kubernetes.core.k8s_info:
+        kind: "Secret"
+        name: "legacy-mongodb-mongo-admin-password"
+        namespace: "mongodb-legacy"
+      register: "admin_secret"
+
+    - name: "Get resources named after the release and the chart."
+      kubernetes.core.k8s_info:
+        api_version: "mongodbcommunity.mongodb.com/v1"
+        kind: "MongoDBCommunity"
+        name: "legacy-mongodb-mongodb-instance"
+        namespace: "mongodb-legacy"
+      register: "default_named_resource"
+
+    - name: "Assert that resources use the overridden name."
+      ansible.builtin.assert:
+        that:
+          - mongodb_resource.resources[0].status.phase == "Running"
+          - stateful_set.resources[0].status.availableReplicas == 1
+          - admin_secret.resources | length == 1
+          - default_named_resource.resources | length == 0
+        fail_msg: "Resources do not use the fullname_override name."

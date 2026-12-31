@@ -16,6 +16,7 @@ It install community operator via its helm chart and deploy mongodb replicatset.
   - [mongodb_operator_helm_version](#mongodb_operator_helm_version)
   - [mongodb_operator_memory_limit](#mongodb_operator_memory_limit)
   - [mongodb_operator_memory_request](#mongodb_operator_memory_request)
+  - [mongodb_operator_name](#mongodb_operator_name)
   - [mongodb_operator_namespace](#mongodb_operator_namespace)
   - [mongodb_operator_pod_security_context](#mongodb_operator_pod_security_context)
   - [mongodb_operator_priority_class](#mongodb_operator_priority_class)
@@ -153,6 +154,20 @@ Memory request for operator pod
 
 ```YAML
 mongodb_operator_memory_request: 200Mi
+```
+
+### mongodb_operator_name
+
+Name of the operator Deployment, ServiceAccount and RBAC resources (chart `operator.name`).
+The default equals the MongoDB Community Operator default name: override it when migrating from that operator.
+The Deployment selector derives from it, so changing it on an existing release makes the helm upgrade fail.
+
+**_Type:_** string<br />
+
+#### Default value
+
+```YAML
+mongodb_operator_name: mongodb-kubernetes-operator
 ```
 
 ### mongodb_operator_namespace

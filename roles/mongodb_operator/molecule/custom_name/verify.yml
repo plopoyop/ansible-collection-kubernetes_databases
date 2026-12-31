@@ -1,0 +1,40 @@
+---
+- name: "Verify"
+  hosts: "localhost"
+  connection: "local"
+  gather_facts: false
+
+  tasks:
+    - name: "Wait for the 'mongodb-kubernetes-mck' deployment to be available."
+      kubernetes.core.k8s_info:
+        kind: "Deployment"
+        name: "mongodb-kubernetes-mck"
+        namespace: "mongodb"
+      register: "operator_deployment"
+      until:
+        - operator_deployment.resources | length > 0
+        - operator_deployment.resources[0].status.availableReplicas | default(0) == 1
+      retries: 30
+      delay: 5
+
+    - name: "Get the 'mongodb-kubernetes-mck' service account."
+      kubernetes.core.k8s_info:
+        kind: "ServiceAccount"
+        name: "mongodb-kubernetes-mck"
+        namespace: "mongodb"
+      register: "operator_service_account"
+
+    - name: "Get the default operator deployment."
+      kubernetes.core.k8s_info:
+        kind: "Deployment"
+        name: "mongodb-kubernetes-operator"
+        namespace: "mongodb"
+      register: "default_deployment"
+
+    - name: "Assert that the operator uses the custom name."
+      ansible.builtin.assert:
+        that:
+          - operator_deployment.resources[0].status.availableReplicas == 1
+          - operator_service_account.resources | length == 1
+          - default_deployment.resources | length == 0
+        fail_msg: "The operator does not use mongodb_operator_name."

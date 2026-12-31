@@ -1,0 +1,12 @@
+---
+- name: "Converge"
+  hosts: "localhost"
+  connection: "local"
+  gather_facts: false
+  tasks:
+    - name: "Install mongodb operator with a custom name"
+      ansible.builtin.import_role:
+        name: "mongodb_operator"
+      vars:
+        mongodb_operator_deployment_name: "mongodb-kubernetes"
+        mongodb_operator_name: "mongodb-kubernetes-mck"
