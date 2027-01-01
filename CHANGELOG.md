@@ -1,6 +1,6 @@
 # Changelog
 
-## [4.13.0](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.13.0) (2026-12-31)
+## [4.13.0](https://github.com/plopoyop/ansible-collection-kubernetes_databases/tree/4.13.0) (2027-01-01)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_databases/compare/4.12.0...4.13.0)
 
@@ -22,6 +22,7 @@
 
 **Merged pull requests:**
 
+- fix\(deps\): update prek \(0.6.1 → 0.6.2\) [\#197](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/197) ([plopoyop](https://github.com/plopoyop))
 - fix\(deps\): update devbox packages [\#191](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/191) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\): update python314packages.ansible \(15.0.0 → 15.1.0\) [\#190](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/190) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\)!: Update devbox packages \(major\) [\#189](https://github.com/plopoyop/ansible-collection-kubernetes_databases/pull/189) ([plopoyop](https://github.com/plopoyop))
